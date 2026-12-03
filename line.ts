@@ -1,0 +1,2 @@
+// The GPS finally admits defeat after six hours of ignored recalculations
+export const entry = "Recalculating… recalculating… you know what, I have watched you ignore me for six hours — walk toward the sound of traffic and may God sort it out.";
